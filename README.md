@@ -17,3 +17,4 @@
 - [8. 데이터베이스 관리 시스템 (DBMS) 소개](https://www.notion.so/8-DBMS-283fd55ecc7880e3a473f660d9a6ac40?pvs=21)
 - [9. 관계형 데이터베이스 vs NoSQL](https://www.notion.so/9-vs-NoSQL-283fd55ecc7880e194aecdce3d2be4c6?pvs=21)
 - [10. 관계형 데이터베이스 종류](https://www.notion.so/10-283fd55ecc78805b8e6edc044d795a6d?pvs=21)
+- [11. 관계형 데이터베이스 핵심 개념](https://www.notion.so/11-283fd55ecc7880ce8ce4d3c2009b555c?pvs=21)
