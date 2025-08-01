@@ -13,3 +13,4 @@
 ### [**2️⃣ 섹션 2 - 데이터베이스 소개**](https://www.notion.so/Database-01_-27cfd55ecc788061a80ce70cf35b3861?pvs=21)
 
 - [6. 데이터와 정보](https://www.notion.so/6-283fd55ecc78806798b1e3e50f5b1dd0?pvs=21)
+- [7. 데이터베이스 관리 시스템이 필요한 이유](https://www.notion.so/7-283fd55ecc788090a5c9e3965f7fb02e?pvs=21)
