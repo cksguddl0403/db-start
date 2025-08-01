@@ -16,3 +16,4 @@
 - [7. 데이터베이스 관리 시스템이 필요한 이유](https://www.notion.so/7-283fd55ecc788090a5c9e3965f7fb02e?pvs=21)
 - [8. 데이터베이스 관리 시스템 (DBMS) 소개](https://www.notion.so/8-DBMS-283fd55ecc7880e3a473f660d9a6ac40?pvs=21)
 - [9. 관계형 데이터베이스 vs NoSQL](https://www.notion.so/9-vs-NoSQL-283fd55ecc7880e194aecdce3d2be4c6?pvs=21)
+- [10. 관계형 데이터베이스 종류](https://www.notion.so/10-283fd55ecc78805b8e6edc044d795a6d?pvs=21)
