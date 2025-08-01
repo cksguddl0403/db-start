@@ -1,0 +1,15 @@
+# DB 입문 강의
+
+# **🌱 DABASE CORE START**
+
+> 데이터베이스 입문 강의를 들으며 매일 학습한 내용을 정리한 저장소입니다.
+각 강의의 자세한 내용은 Notion 링크에서 확인하실 수 있습니다.
+> 
+
+---
+
+## **📖 목차**
+
+### [**2️⃣ 섹션 2 - 데이터베이스 소개**](https://www.notion.so/Database-01_-27cfd55ecc788061a80ce70cf35b3861?pvs=21)
+
+- [6. 데이터와 정보](https://www.notion.so/6-283fd55ecc78806798b1e3e50f5b1dd0?pvs=21)
