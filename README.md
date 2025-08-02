@@ -18,3 +18,9 @@
 - [9. 관계형 데이터베이스 vs NoSQL](https://www.notion.so/9-vs-NoSQL-283fd55ecc7880e194aecdce3d2be4c6?pvs=21)
 - [10. 관계형 데이터베이스 종류](https://www.notion.so/10-283fd55ecc78805b8e6edc044d795a6d?pvs=21)
 - [11. 관계형 데이터베이스 핵심 개념](https://www.notion.so/11-283fd55ecc7880ce8ce4d3c2009b555c?pvs=21)
+
+---
+
+### [**3️⃣ 섹션 3 - 데이터베이스 시작**](https://www.notion.so/Database-02_-27cfd55ecc788054a5dee85751a1fc13?pvs=21)
+
+- [13. 데이터베이스 시작하기1](https://www.notion.so/13-1-283fd55ecc788033bcf3f2f61baef758?pvs=21)
