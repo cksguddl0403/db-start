@@ -27,3 +27,4 @@
 - [14. 데이터베이스 시작하기2](https://www.notion.so/14-2-283fd55ecc7880a88e2dc30d5cb71f46?pvs=21)
 - [15. SQL이란?](https://www.notion.so/15-SQL-283fd55ecc788051a005cd1178f72f56?pvs=21)
 - [16. 데이터 타입](https://www.notion.so/16-283fd55ecc788072bddcdb23f6e732dc?pvs=21)
+- [17. 제약 조건](https://www.notion.so/17-283fd55ecc788039b81dc3e0f32520bb?pvs=21)
