@@ -24,3 +24,4 @@
 ### [**3️⃣ 섹션 3 - 데이터베이스 시작**](https://www.notion.so/Database-02_-27cfd55ecc788054a5dee85751a1fc13?pvs=21)
 
 - [13. 데이터베이스 시작하기1](https://www.notion.so/13-1-283fd55ecc788033bcf3f2f61baef758?pvs=21)
+- [14. 데이터베이스 시작하기2](https://www.notion.so/14-2-283fd55ecc7880a88e2dc30d5cb71f46?pvs=21)
