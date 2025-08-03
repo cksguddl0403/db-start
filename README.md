@@ -38,3 +38,4 @@
 - [21. DDL - 테이블 변경, 제거](https://www.notion.so/21-DDL-283fd55ecc788018a7dfd7e8beafd078?pvs=21)
 - [22. DML - 등록](https://www.notion.so/22-DML-283fd55ecc78806faa56d89f10467353?pvs=21)
 - [23. DML - 수정](https://www.notion.so/23-DML-283fd55ecc78809495aadcd2bb7140fc?pvs=21)
+- [24. DML - 삭제](https://www.notion.so/24-DML-283fd55ecc7880d4b0c0d609ed1a9216?pvs=21)
