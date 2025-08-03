@@ -39,3 +39,4 @@
 - [22. DML - 등록](https://www.notion.so/22-DML-283fd55ecc78806faa56d89f10467353?pvs=21)
 - [23. DML - 수정](https://www.notion.so/23-DML-283fd55ecc78809495aadcd2bb7140fc?pvs=21)
 - [24. DML - 삭제](https://www.notion.so/24-DML-283fd55ecc7880d4b0c0d609ed1a9216?pvs=21)
+- [25. 제약 조건 활용](https://www.notion.so/25-283fd55ecc78809cb6b2e162458a6759?pvs=21)
