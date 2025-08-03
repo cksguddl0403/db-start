@@ -36,3 +36,4 @@
 - [19. DDL - 테이블 생성1](https://www.notion.so/19-DDL-1-283fd55ecc78805db5bbfe3bce80865d?pvs=21)
 - [20. DDL - 테이블 생성2](https://www.notion.so/20-DDL-2-283fd55ecc78808bb66ada786b91aed2?pvs=21)
 - [21. DDL - 테이블 변경, 제거](https://www.notion.so/21-DDL-283fd55ecc788018a7dfd7e8beafd078?pvs=21)
+- [22. DML - 등록](https://www.notion.so/22-DML-283fd55ecc78806faa56d89f10467353?pvs=21)
