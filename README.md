@@ -34,3 +34,4 @@
 ### [**4️⃣ 섹션 4 - SQL: 데이터 관리**](https://www.notion.so/Database-03_SQL-27cfd55ecc7880d9929ed2b76415144d?pvs=21)
 
 - [19. DDL - 테이블 생성1](https://www.notion.so/19-DDL-1-283fd55ecc78805db5bbfe3bce80865d?pvs=21)
+- [20. DDL - 테이블 생성2](https://www.notion.so/20-DDL-2-283fd55ecc78808bb66ada786b91aed2?pvs=21)
