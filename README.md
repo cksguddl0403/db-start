@@ -40,3 +40,4 @@
 - [23. DML - 수정](https://www.notion.so/23-DML-283fd55ecc78809495aadcd2bb7140fc?pvs=21)
 - [24. DML - 삭제](https://www.notion.so/24-DML-283fd55ecc7880d4b0c0d609ed1a9216?pvs=21)
 - [25. 제약 조건 활용](https://www.notion.so/25-283fd55ecc78809cb6b2e162458a6759?pvs=21)
+- [26. 문제와 풀이](https://www.notion.so/26-283fd55ecc7880cf8f2cf991d723098d?pvs=21)
