@@ -28,3 +28,9 @@
 - [15. SQL이란?](https://www.notion.so/15-SQL-283fd55ecc788051a005cd1178f72f56?pvs=21)
 - [16. 데이터 타입](https://www.notion.so/16-283fd55ecc788072bddcdb23f6e732dc?pvs=21)
 - [17. 제약 조건](https://www.notion.so/17-283fd55ecc788039b81dc3e0f32520bb?pvs=21)
+
+---
+
+### [**4️⃣ 섹션 4 - SQL: 데이터 관리**](https://www.notion.so/Database-03_SQL-27cfd55ecc7880d9929ed2b76415144d?pvs=21)
+
+- [19. DDL - 테이블 생성1](https://www.notion.so/19-DDL-1-283fd55ecc78805db5bbfe3bce80865d?pvs=21)
