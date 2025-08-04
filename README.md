@@ -49,3 +49,4 @@
 - [28. 조회 실습 데이터 준비](https://www.notion.so/28-283fd55ecc788021b430f1366ea5b678?pvs=21)
 - [29. SELECT - 조회](https://www.notion.so/29-SELECT-283fd55ecc78802cb8faf8cd3c074517?pvs=21)
 - [30. WHERE - 기본 검색](https://www.notion.so/30-WHERE-283fd55ecc7880c0934fc62a6e66d489?pvs=21)
+- [31. WHERE - 편리한 조건 검색](https://www.notion.so/31-WHERE-283fd55ecc78806cb743f99e51477843?pvs=21)
