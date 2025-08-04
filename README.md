@@ -47,3 +47,4 @@
 ### **5️⃣ 섹션 5 - SQL: 조회와 정렬**
 
 - [28. 조회 실습 데이터 준비](https://www.notion.so/28-283fd55ecc788021b430f1366ea5b678?pvs=21)
+- [29. SELECT - 조회](https://www.notion.so/29-SELECT-283fd55ecc78802cb8faf8cd3c074517?pvs=21)
