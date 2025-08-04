@@ -53,3 +53,4 @@
 - [32. ORDER BY - 정렬](https://www.notion.so/32-ORDER-BY-283fd55ecc7880aa8525d01b8906b890?pvs=21)
 - [33. LIMIT - 개수 제한](https://www.notion.so/33-LIMIT-283fd55ecc7880b2b4edf04f45781f9d?pvs=21)
 - [34. DISTINCT - 중복 제거](https://www.notion.so/34-DISTINCT-283fd55ecc7880b9bb5beb4a789c8630?pvs=21)
+- [35. NULL - 알 수 없는 값](https://www.notion.so/35-NULL-283fd55ecc78802a8779f836b2cc2f4a?pvs=21)
