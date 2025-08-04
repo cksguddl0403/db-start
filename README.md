@@ -51,3 +51,4 @@
 - [30. WHERE - 기본 검색](https://www.notion.so/30-WHERE-283fd55ecc7880c0934fc62a6e66d489?pvs=21)
 - [31. WHERE - 편리한 조건 검색](https://www.notion.so/31-WHERE-283fd55ecc78806cb743f99e51477843?pvs=21)
 - [32. ORDER BY - 정렬](https://www.notion.so/32-ORDER-BY-283fd55ecc7880aa8525d01b8906b890?pvs=21)
+- [33. LIMIT - 개수 제한](https://www.notion.so/33-LIMIT-283fd55ecc7880b2b4edf04f45781f9d?pvs=21)
