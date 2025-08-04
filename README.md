@@ -41,3 +41,9 @@
 - [24. DML - 삭제](https://www.notion.so/24-DML-283fd55ecc7880d4b0c0d609ed1a9216?pvs=21)
 - [25. 제약 조건 활용](https://www.notion.so/25-283fd55ecc78809cb6b2e162458a6759?pvs=21)
 - [26. 문제와 풀이](https://www.notion.so/26-283fd55ecc7880cf8f2cf991d723098d?pvs=21)
+
+---
+
+### **5️⃣ 섹션 5 - SQL: 조회와 정렬**
+
+- [28. 조회 실습 데이터 준비](https://www.notion.so/28-283fd55ecc788021b430f1366ea5b678?pvs=21)
