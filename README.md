@@ -52,3 +52,4 @@
 - [31. WHERE - 편리한 조건 검색](https://www.notion.so/31-WHERE-283fd55ecc78806cb743f99e51477843?pvs=21)
 - [32. ORDER BY - 정렬](https://www.notion.so/32-ORDER-BY-283fd55ecc7880aa8525d01b8906b890?pvs=21)
 - [33. LIMIT - 개수 제한](https://www.notion.so/33-LIMIT-283fd55ecc7880b2b4edf04f45781f9d?pvs=21)
+- [34. DISTINCT - 중복 제거](https://www.notion.so/34-DISTINCT-283fd55ecc7880b9bb5beb4a789c8630?pvs=21)
