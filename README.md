@@ -55,3 +55,9 @@
 - [34. DISTINCT - 중복 제거](https://www.notion.so/34-DISTINCT-283fd55ecc7880b9bb5beb4a789c8630?pvs=21)
 - [35. NULL - 알 수 없는 값](https://www.notion.so/35-NULL-283fd55ecc78802a8779f836b2cc2f4a?pvs=21)
 - [36. 문제와 풀이](https://www.notion.so/36-283fd55ecc788079acddde09e0b555e5?pvs=21)
+
+---
+
+### **6️⃣ 섹션 6 - SQL: 데이터 가공**
+
+- [38. 산술 연산](https://www.notion.so/38-283fd55ecc788089bf96e05d6eb7709c?pvs=21)
