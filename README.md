@@ -64,3 +64,4 @@
 - [39. 문자열 함수](https://www.notion.so/39-283fd55ecc7880acb946f0bdcd50ed48?pvs=21)
 - [40. NULL 함수](https://www.notion.so/40-NULL-283fd55ecc788091b199d92f1a657c86?pvs=21)
 - [41. 다양한 함수 소개](https://www.notion.so/41-283fd55ecc78802fabecd5c33d7ca9a4?pvs=21)
+- [42. 문제와 풀이](https://www.notion.so/42-283fd55ecc7880a18dd3d46611a406fb?pvs=21)
