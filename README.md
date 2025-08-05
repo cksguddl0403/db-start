@@ -61,3 +61,4 @@
 ### **6️⃣ 섹션 6 - SQL: 데이터 가공**
 
 - [38. 산술 연산](https://www.notion.so/38-283fd55ecc788089bf96e05d6eb7709c?pvs=21)
+- [39. 문자열 함수](https://www.notion.so/39-283fd55ecc7880acb946f0bdcd50ed48?pvs=21)
