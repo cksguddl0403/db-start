@@ -65,3 +65,9 @@
 - [40. NULL 함수](https://www.notion.so/40-NULL-283fd55ecc788091b199d92f1a657c86?pvs=21)
 - [41. 다양한 함수 소개](https://www.notion.so/41-283fd55ecc78802fabecd5c33d7ca9a4?pvs=21)
 - [42. 문제와 풀이](https://www.notion.so/42-283fd55ecc7880a18dd3d46611a406fb?pvs=21)
+
+---
+
+### **7️⃣ 섹션 7 - SQL: 집계와 그룹핑**
+
+- [44. 집계와 그룹핑 실습 데이터 준비](https://www.notion.so/44-283fd55ecc78808b8b1ef21113fcda7f?pvs=21)
