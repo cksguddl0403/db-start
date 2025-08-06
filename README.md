@@ -71,3 +71,4 @@
 ### **7️⃣ 섹션 7 - SQL: 집계와 그룹핑**
 
 - [44. 집계와 그룹핑 실습 데이터 준비](https://www.notion.so/44-283fd55ecc78808b8b1ef21113fcda7f?pvs=21)
+- [45. 집계 함수](https://www.notion.so/45-283fd55ecc7880dd8019d79d3e8ba990?pvs=21)
