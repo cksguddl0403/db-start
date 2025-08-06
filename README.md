@@ -77,3 +77,4 @@
 - [48. HAVING - 그룹 필터링1](https://www.notion.so/48-HAVING-1-283fd55ecc788035b977efdb48a7e658?pvs=21)
 - [49. HAVING - 그룹 필터링2](https://www.notion.so/49-HAVING-2-283fd55ecc78806c9b31ee646844017d?pvs=21)
 - [50. SQL 실행 순서](https://www.notion.so/50-SQL-283fd55ecc788025bfd2d7f5888e8ea8?pvs=21)
+- [51. 문제와 풀이](https://www.notion.so/51-283fd55ecc78806a8839d8f92ae9d63f?pvs=21)
