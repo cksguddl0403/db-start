@@ -73,3 +73,4 @@
 - [44. 집계와 그룹핑 실습 데이터 준비](https://www.notion.so/44-283fd55ecc78808b8b1ef21113fcda7f?pvs=21)
 - [45. 집계 함수](https://www.notion.so/45-283fd55ecc7880dd8019d79d3e8ba990?pvs=21)
 - [46. GROUP BY - 그룹으로 묶기](https://www.notion.so/46-GROUP-BY-283fd55ecc78807da37ae4002b1982b3?pvs=21)
+- [47. GROUP BY - 주의사항](https://www.notion.so/47-GROUP-BY-283fd55ecc7880048cdde01502bd802d?pvs=21)
